@@ -327,6 +327,10 @@ display: flex;
     padding: 0px 150px 0px 0px;
     align-items: center;
 }
+
+.r2 i{
+    color: gold;
+}
 .r3 i{
     color: gold;
 }
